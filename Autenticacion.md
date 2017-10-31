@@ -1,3 +1,3 @@
 # Autenticacion
 
-Se posee un sistema de autenticación que genera un **token** que almacena los datos del usuario (**username** y **password**, en los tests se usa uno predeterminado) al "**logearse**". Cuando el sistema recibe una llamada a los servicios que requieran autenticacion, verificara los datos entre el **token **y la base de datos de usuarios. De esta manera, se permite el acceso si los datos son validos, caso contrario se deniega el acceso.
+Se posee un sistema de autenticación que genera un **token** que almacena los datos del usuario (**username** y **password**, en los tests se usa uno predeterminado) al "**logearse**". Cuando el sistema recibe una llamada a los servicios que requieran autenticacion, verificara los datos entre el **token** y la base de datos de usuarios. De esta manera, se permite el acceso si los datos son validos, caso contrario se deniega el acceso.
