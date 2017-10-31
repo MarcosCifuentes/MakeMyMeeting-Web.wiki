@@ -29,7 +29,15 @@ Se encuentran los DAO (Data Access Object), los cuales son los encargados de rea
 * MeetingRest y CalendarRest: Estas clases son utilizadas para generar objetos JSON, consumidos por los servicios REST.  
 
 ## Paquete RESTControllers
+Se generan los _endpoints_, con los cuales se realizan los servicios de consulta y ABM del sistema, consumiendo los servicios DAO. 
+
+* CalendarRestController
+* SiteRestController
+* MeetingRestController
+* UserRestController
 
 ## Paquete Login
+Es el encargado de generar el _token_ de autenticación.
+Ver:[Sistema de autenticación](https://github.com/MarcosCifuentes/MakeMyMeeting-Web/wiki/Sistema-de-Autenticaci%C3%B3n)
 
 ## Paquete Test
