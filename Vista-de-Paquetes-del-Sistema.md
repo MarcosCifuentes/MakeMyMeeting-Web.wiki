@@ -37,7 +37,7 @@ Se generan los _endpoints_, con los cuales se realizan los servicios de consulta
 * UserRestController
 
 ## Paquete Login
-Es el encargado de generar el _token_ de autenticación.
-Ver:[Sistema de autenticación](https://github.com/MarcosCifuentes/MakeMyMeeting-Web/wiki/Sistema-de-Autenticaci%C3%B3n)
+Es el encargado de generar los datos de usuario el _token_ de autenticación.
+Ver: [Sistema de autenticación](https://github.com/MarcosCifuentes/MakeMyMeeting-Web/wiki/Sistema-de-Autenticaci%C3%B3n)
 
 ## Paquete Test
