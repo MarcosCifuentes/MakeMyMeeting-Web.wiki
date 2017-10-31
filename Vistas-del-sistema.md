@@ -31,6 +31,7 @@ Este diagrama contiene dos nodos:
         * Apache Tomcat: Encargado del despliegue de la aplicación en un servidor web.
         * TestNG: Librería que ejecuta los casos de test.
         * Java: IDE utilizado para el desarrollo del sistema.
+
     * Hardware:
         * SSD: Sata 1Tb.
         * Motherboard: GIGABYTE GA-Z170XP-SLI DDR4 ATX.
@@ -41,6 +42,7 @@ Este diagrama contiene dos nodos:
         * SSD: Sata 1Tb.
         * Motherboard: GIGABYTE GA-Z170XP-SLI DDR4 ATX.
         * Placa de Video: Nvidia GTX 1080 TI.
+
      * Software: 
         * MySQL JDBC: Controlador para realizar conexiones a una base de datos MySQL desde Java.
         * SO: Windows 7 Enterprise.
