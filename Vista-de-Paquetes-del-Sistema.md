@@ -13,8 +13,22 @@
 Las cuales contienen atributos y funcionalidad básica.
 
 ## Paquete Services
+Se encuentran los DAO (Data Access Object), los cuales son los encargados de realizar las funcionalidades de consulta y ABM del sistema:
 
-## Paque:te RESTControllers
+* **DAOUser**: Contiene métodos con los cuales podemos gestionar los datos del usuario, invitar usuarios a reuniones, aceptar o declinar invitaciones, compartir calendario y brinda datos para realizar _login_.
+
+* **DAOCalendar**: Contiene métodos con los cuales podemos gestionar los datos del calendario  y verifica si existen conflictos de superposición de horario en las reuniones del calendario.
+
+* **DAOSite**: Contiene métodos con los cuales podemos gestionar los datos del sitio y verifica si existen conflictos de superposición de horario en las reuniones del calendario.
+
+* **DAOMeeting**: Contiene métodos con los cuales podemos gestionar los datos de las reuniones, e implementa los métodos:
+    * getMeetingsByUserAndDay: recibe id usuario y fecha, con los cuales realiza la búsqueda de reuniones y retorna una lista.
+    * getMeetingsByUserBetweenDates: recibe un id usuario y dos fechas, y retorna una lista de reuniones, propias del usuario, entre dichas fechas.
+    * getOverlapMeetings: recibe id usuario y dos fechas, y retorna una lista de reuniones, propias del usuario, que tengan conflicto de horario con las fechas recibidas.
+
+*MeetingRest y CalendarRest: Estas clases son utilizadas para generar objetos JSON, consumidos por los servicios REST.  
+
+## Paquete RESTControllers
 
 ## Paquete Login
 
