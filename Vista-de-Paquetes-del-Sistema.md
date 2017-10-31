@@ -26,7 +26,7 @@ Se encuentran los DAO (Data Access Object), los cuales son los encargados de rea
     * getMeetingsByUserBetweenDates: recibe un id usuario y dos fechas, y retorna una lista de reuniones, propias del usuario, entre dichas fechas.
     * getOverlapMeetings: recibe id usuario y dos fechas, y retorna una lista de reuniones, propias del usuario, que tengan conflicto de horario con las fechas recibidas.
 
-*MeetingRest y CalendarRest: Estas clases son utilizadas para generar objetos JSON, consumidos por los servicios REST.  
+* MeetingRest y CalendarRest: Estas clases son utilizadas para generar objetos JSON, consumidos por los servicios REST.  
 
 ## Paquete RESTControllers
 
