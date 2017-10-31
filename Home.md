@@ -5,9 +5,9 @@ Se realizo una aplicación, Make My Meeting Web, la cual le permite al usuario p
 El sistema permite:
 * ABM de Usuario, Calendario, Reunión y Sitio (elementos dentro del sistema).
 * Permite al usuario realizar consultas de sus reuniones:
- * Entre un rango de fechas.
- *  Dado un día especifico.
- *  Verificar si una nueva fecha de reunión tiene conflicto con las ya existentes.
+    * Entre un rango de fechas.
+    * Dado un día especifico.
+    * Verificar si una nueva fecha de reunión tiene conflicto con las ya existentes.
 
 
 
