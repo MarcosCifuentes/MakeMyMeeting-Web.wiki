@@ -4,11 +4,11 @@
 
 ## Paquete Entities
  Se encuentran las entidades que conforman el sistema: 
-* "User"
-* "Calendar" 
-* "Site" 
-* "Meeting"
-* "Invitation"
+* _User_
+_* Calendar _
+_* Site _
+_* Meeting_
+_* Invitation_
 
 Las cuales contienen atributos y funcionalidad básica.
 
