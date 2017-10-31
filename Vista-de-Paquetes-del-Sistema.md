@@ -8,7 +8,8 @@
 * "Calendar" 
 * "Site" 
 * "Meeting"
-*  "Invitation"
+* "Invitation"
+
 Las cuales contienen atributos y funcionalidad básica.
 
 ## Paquete Services
